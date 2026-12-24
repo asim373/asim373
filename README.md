@@ -15,4 +15,15 @@
 ---
 [![](https://komarev.com/ghpvc/?username=asim373&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🚀 Featured Projects
+
+### 🛒 Corevia POS
+A full-stack supermarket point-of-sale system for managing products, sales, payments, inventory, staff, expenses, and reports.
+
+[View Corevia POS Repository](https://github.com/asim373/Corevia-POS)
+
+### 🧾 Inveqra
+An AI-powered document and invoice SaaS platform with OCR, structured extraction, validation, AI-assisted review, reporting, and exports.
+
+[View Inveqra Repository](https://github.com/asim373/Inveqra)
